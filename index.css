@@ -1,0 +1,61 @@
+header{
+    align-self: baseline;
+}
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 20px; 
+    background-image: url("../../Downloads/Baixar projeto de circuito eletrônico em um fundo roxo escuro gratuitamente.jfif");
+}
+
+
+h1{
+    text-align: center;
+    color: rgb(184, 88, 232);
+}
+
+h3{
+    text-align: center;
+    color: rgb(184, 88, 232);
+}
+
+form{
+    color:rgb(93, 0, 100);
+    background: #dcafff;
+    border-radius: 20px;
+    padding: 27px;
+    max-width: 425px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgb(197, 72, 255);
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+button{
+    display: block;
+    margin-top: 20px;
+    background: #ee35ff;
+    color: rgb(116, 0, 114);
+    border: 10px;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #eaa6ff;
+}
+
+.fieldset{
+    color: rgb(255, 0, 242);
+
+}
+.fonte{
+   font-family: "Jersey 15", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
